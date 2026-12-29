@@ -1,0 +1,7 @@
+# 本地 Python 依赖缓存（运行环境生成，不属于复习资料）
+.pylibs/
+
+# 系统自动生成的文件
+Thumbs.db
+desktop.ini
+.DS_Store
